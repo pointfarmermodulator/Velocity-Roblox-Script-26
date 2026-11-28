@@ -1,0 +1,19 @@
+{
+  "overlay": {
+    "toggle_key": "INSERT",
+    "panic_key": "END",
+    "fps_limit": 144,
+    "stream_proof": true
+  },
+  "visuals": {
+    "boxes": true,
+    "skeletons": true,
+    "health_bars": true,
+    "distance": true,
+    "names": true
+  },
+  "profiles": {
+    "active": "legit",
+    "available": ["legit", "visual", "custom"]
+  }
+}
